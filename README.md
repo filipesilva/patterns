@@ -63,3 +63,23 @@ Usual caveats for dynamic bindings apply: they are captured by `future` but not 
 ;; => {:status 200, :body "Hello Ada"}
 ```
 
+
+## Development
+
+Start a server with [neorepl](https://github.com/nrepl/neorepl), and leave it running:
+
+``` shell
+neorepl server --aliases :test
+```
+
+Then, from another terminal:
+
+``` shell
+# start a REPL
+neorepl
+# reload what changed
+neorepl reload
+# run all the tests, or only some
+neorepl test
+neorepl test filipesilva.patterns.stack-test
+```
